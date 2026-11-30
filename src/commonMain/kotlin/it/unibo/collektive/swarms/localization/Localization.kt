@@ -16,6 +16,7 @@ import it.unibo.collektive.swarms.geometry.times
 import it.unibo.collektive.swarms.geometry.zeroSpeed
 import it.unibo.collektive.swarms.sensors.RelativePositionSensor
 import kotlin.Double.Companion.NaN
+import kotlin.Double.Companion.POSITIVE_INFINITY
 
 /**
  * Where a device is in the [frame] fixed by the anchors.
@@ -67,7 +68,7 @@ fun Aggregate<Int>.positionRelativeTo(source: Boolean, sensor: RelativePositionS
     val (_, relative) = gradientCast(
         source = source,
         local = localId to zeroSpeed,
-        metric = mapNeighborhood { sensor.relativeTo(it).norm },
+        metric = mapNeighborhood(default = POSITIVE_INFINITY) { sensor.relativeTo(it).norm },
         accumulateData = { _, _, (neighbor, position) -> localId to position + sensor.relativeTo(neighbor) },
     )
     return Position(relative.x, relative.y)

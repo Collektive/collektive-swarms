@@ -3,6 +3,7 @@ package it.unibo.collektive.swarms.geometry
 import kotlin.math.cos
 import kotlin.math.hypot
 import kotlin.math.sin
+import kotlinx.serialization.Serializable
 
 /**
  * A point in the plane, in the simulation coordinate system.
@@ -10,6 +11,7 @@ import kotlin.math.sin
  * @property x The horizontal coordinate.
  * @property y The vertical coordinate.
  */
+@Serializable
 data class Position(override val x: Double, override val y: Double) : Vector2D {
     /** Well-known positions. */
     companion object {

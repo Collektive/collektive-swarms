@@ -5,11 +5,14 @@ collektive = "31.0.0"
 [libraries]
 collektive-dsl = { module = "it.unibo.collektive:collektive-dsl", version.ref = "collektive" }
 collektive-stdlib = { module = "it.unibo.collektive:collektive-stdlib", version.ref = "collektive" }
+kotlinx-serialization-core = "org.jetbrains.kotlinx:kotlinx-serialization-core:1.13.0"
+collektive-test-tooling = { module = "it.unibo.collektive:collektive-test-tooling", version.ref = "collektive" }
 
 [plugins]
 collektive = { id = "it.unibo.collektive.collektive-plugin", version.ref = "collektive" }
 dokka = { id = "org.jetbrains.dokka", version = "2.3.0" }
 gitSemVer = { id = "org.danilopianini.git-sensitive-semantic-versioning", version = "7.3.0" }
 kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
 kotlin-qa = { id = "org.danilopianini.gradle-kotlin-qa", version = "1.10.2" }
 publishOnCentral = { id = "org.danilopianini.publish-on-central", version = "9.3.3" }

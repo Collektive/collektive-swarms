@@ -9,6 +9,7 @@ import it.unibo.collektive.stdlib.spreading.gradientCast
 import kotlin.Double.Companion.NaN
 import kotlin.Double.Companion.POSITIVE_INFINITY
 import kotlin.math.abs
+import kotlinx.serialization.Serializable
 
 /**
  * Elects the anchors fixing the frame from the [neighborDistances] only: anchor 1 is the leader, elected within
@@ -70,12 +71,14 @@ fun Aggregate<Int>.electAnchors(
  * A device that may become anchor 2 or 3: how far it is from the corner of the base ([baseError]) and from the top
  * ([topError], infinite if too close to the line 1-2) of the triangle of the anchors, and [height] away from the line.
  */
+@Serializable
 private data class Candidate(val id: Int, val baseError: Double, val topError: Double, val height: Double)
 
 /**
  * What reaches anchor 1: the best candidate for the [base] (anchor 2), the best one for the [top] (anchor 3), and the
  * reports of the current [anchors].
  */
+@Serializable
 private data class CandidateReports(val base: Candidate?, val top: Candidate?, val anchors: Map<Int, Candidate>) {
     fun merge(other: CandidateReports) = CandidateReports(
         base = listOfNotNull(base, other.base).minByOrNull { it.baseError },
@@ -88,6 +91,7 @@ private data class CandidateReports(val base: Candidate?, val top: Candidate?, v
  * The anchors 2 and 3 chosen by anchor 1 (null until chosen), and for how many rounds their reports are [missed2] and
  * [missed3].
  */
+@Serializable
 private data class AnchorChoice(
     val anchor2: Int? = null,
     val anchor3: Int? = null,

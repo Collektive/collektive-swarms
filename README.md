@@ -56,3 +56,10 @@ placed in that frame (e.g., `step.frame.position?.let(step.shape::invoke)` is th
 shape).
 The parameters (`LatticeParameters`, `AnchorParameters`, `SelfAlignmentParameters`) default to the values of the
 experiments in the paper; the reach of the Lloyd cells should be about half of the communication range.
+
+## Networking
+
+The values exchanged with the neighbors are `@Serializable`, so the program runs on networks that serialize messages.
+Some of them are non-finite doubles on purpose (`NaN` and `Infinity` until the anchors and the distances are known),
+and the default `Json` format of kotlinx.serialization fails on them: use
+`Json { allowSpecialFloatingPointValues = true }` or a binary format such as Protobuf or CBOR.

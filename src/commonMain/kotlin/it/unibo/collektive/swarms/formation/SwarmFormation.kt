@@ -16,6 +16,10 @@ import it.unibo.collektive.swarms.sdf.SDF
  * 4. [actuate] maps the resulting control velocity into the body frame of the device.
  *
  * The device applies the returned [FormationStep.velocity]: the library never moves it.
+ *
+ * The values exchanged with the neighbors include non-finite doubles (`NaN` and `Infinity` until the anchors and the
+ * distances are known): when the network serializes them, use a format that supports them, such as
+ * `Json { allowSpecialFloatingPointValues = true }`, Protobuf, or CBOR (the default `Json` fails on them).
  */
 fun Aggregate<Int>.swarmFormation(
     positioning: Positioning,

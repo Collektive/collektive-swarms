@@ -1,7 +1,9 @@
 package it.unibo.collektive.swarms.sensors
 
 import it.unibo.collektive.swarms.geometry.Position
+import it.unibo.collektive.swarms.geometry.SpeedControl2D
 import it.unibo.collektive.swarms.geometry.Vector2D
+import kotlin.Double.Companion.POSITIVE_INFINITY
 
 // What a device perceives of space: the library reads its sensors only through these interfaces, so that the same
 // program runs on a simulator or on a real robot, whichever implements them.
@@ -18,6 +20,12 @@ fun interface LocationSensor {
 fun interface RelativePositionSensor {
     /** The vector going from [neighbor] to this device (`self - neighbor`). */
     fun relativeTo(neighbor: Int): Vector2D
+
+    /** Well-known displacements. */
+    companion object {
+        /** The displacement of a device without a reading: infinitely far, so that it is never picked. */
+        val unknownOffset: SpeedControl2D = SpeedControl2D(POSITIVE_INFINITY, POSITIVE_INFINITY)
+    }
 }
 
 /** A range-only sensor: the distance from each neighbor, without bearing (e.g., UWB ranging). */
