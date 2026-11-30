@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.4.21"
-collektive = "30.0.1"
+collektive = "31.0.0"
 
 [libraries]
 collektive-dsl = { module = "it.unibo.collektive:collektive-dsl", version.ref = "collektive" }
