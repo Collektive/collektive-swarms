@@ -12,4 +12,4 @@ dokka = { id = "org.jetbrains.dokka", version = "2.2.0" }
 gitSemVer = { id = "org.danilopianini.git-sensitive-semantic-versioning", version = "7.3.0" }
 kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
 kotlin-qa = { id = "org.danilopianini.gradle-kotlin-qa", version = "1.10.2" }
-publishOnCentral = { id = "org.danilopianini.publish-on-central", version = "9.3.2" }
+publishOnCentral = { id = "org.danilopianini.publish-on-central", version = "9.3.3" }
