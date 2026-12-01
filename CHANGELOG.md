@@ -1,3 +1,27 @@
+## [0.1.1](https://github.com/Collektive/collektive-swarms/compare/0.1.0...0.1.1) (2026-12-01)
+
+### Dependency updates
+
+* **core-deps:** update collektive to v30 ([20d7980](https://github.com/Collektive/collektive-swarms/commit/20d7980fb6af38da7dcd323a02ccedacdcf02bb5))
+* **core-deps:** update collektive to v31 ([a81544a](https://github.com/Collektive/collektive-swarms/commit/a81544af4b9a891b61ed5706a761607f49bdbde0))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([bbfa31a](https://github.com/Collektive/collektive-swarms/commit/bbfa31ae6ec70dcd8f0eb3dd3477c8365d5342a0))
+* **deps:** update gradle to v9.9.3 ([72de0ff](https://github.com/Collektive/collektive-swarms/commit/72de0ff069cac7ac59bafa1886ed57310361d109))
+* **deps:** update node.js to v26 ([85a9df9](https://github.com/Collektive/collektive-swarms/commit/85a9df9630f670eecb8bf4ead91b9fbe83292792))
+* **deps:** update plugin publishoncentral to v9.3.3 ([366691c](https://github.com/Collektive/collektive-swarms/commit/366691cd6829d71ac14d4818eac45988f9cba023))
+
+### Bug Fixes
+
+* adapt to collektive v31 ([#11](https://github.com/Collektive/collektive-swarms/issues/11)) ([da4ce18](https://github.com/Collektive/collektive-swarms/commit/da4ce1840d4013545883b299cff7ea7e1b99ce12))
+* **ci:** update dispatcher ([a2f422a](https://github.com/Collektive/collektive-swarms/commit/a2f422acfc81c0ece0798581fcfc6d072a51b760))
+
+### Documentation
+
+* **deps:** update plugin dokka to v2.3.0 ([d1ec359](https://github.com/Collektive/collektive-swarms/commit/d1ec359d65bf47b1df209cad936faccd4d020d45))
+
+### General maintenance
+
+* **release:** update gradle.properties .env versions to 0.1.0 [skip ci] ([726190a](https://github.com/Collektive/collektive-swarms/commit/726190a53ddb9390a651634f20de1a7e338c30ec))
+
 ## [0.1.0](https://github.com/Collektive/collektive-swarms/compare/v0.0.0...0.1.0) (2026-11-23)
 
 ### Features
