@@ -5,6 +5,7 @@ import kotlin.math.cos
 import kotlin.math.sin
 import kotlin.math.sqrt
 import kotlin.random.Random
+import kotlinx.serialization.Serializable
 
 /** A vector in the plane: a displacement, a direction, or a velocity. */
 interface Vector2D {
@@ -19,6 +20,7 @@ interface Vector2D {
 }
 
 /** A velocity in the plane: the control input of a device. */
+@Serializable
 data class SpeedControl2D(override val x: Double, override val y: Double) : Vector2D {
     override fun toString(): String = "Control($x, $y)"
 }

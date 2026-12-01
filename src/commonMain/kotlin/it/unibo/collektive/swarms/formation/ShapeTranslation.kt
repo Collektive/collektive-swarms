@@ -7,11 +7,13 @@ import it.unibo.collektive.swarms.localization.ReferenceFrame
 import it.unibo.collektive.swarms.sdf.SDF
 import it.unibo.collektive.swarms.sdf.deepestPointFrom
 import it.unibo.collektive.swarms.sdf.translate
+import kotlinx.serialization.Serializable
 
 /**
  * The shape held by a device: its [name] in the catalog, and the point [inside] it that the devices place where the
  * shape belongs (the leader, or the centroid of the anchors).
  */
+@Serializable
 private data class HeldShape(val name: String, val inside: Position)
 
 /**

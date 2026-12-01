@@ -12,6 +12,7 @@ import it.unibo.collektive.swarms.geometry.times
 import it.unibo.collektive.swarms.sensors.DistanceSensor
 import it.unibo.collektive.swarms.sensors.LocationSensor
 import it.unibo.collektive.swarms.sensors.RelativePositionSensor
+import kotlin.Double.Companion.POSITIVE_INFINITY
 
 private const val DEFAULT_LEADER_BOUND = 50
 
@@ -116,7 +117,8 @@ fun Aggregate<Int>.leaderPositioning(
 ): ReferenceFrame {
     val isLeader = boundedElection(-localId, leaderElectionBound) == localId
     val position = positionRelativeTo(isLeader, sensor)
-    val offsets = mapNeighborhood { sensor.relativeTo(it) * -1.0 }.neighbors.values.list
+    val offsets = mapNeighborhood(default = RelativePositionSensor.unknownOffset) { sensor.relativeTo(it) * -1.0 }
+        .neighbors.values.list
     return ReferenceFrame(position, offsets, isLeader = isLeader)
 }
 
@@ -129,7 +131,9 @@ fun Aggregate<Int>.anchorPositioning(
     sensor: DistanceSensor,
     parameters: AnchorParameters = AnchorParameters(),
 ): ReferenceFrame {
-    val neighborDistances = mapNeighborhood { if (it == localId) 0.0 else sensor.distanceTo(it) }
+    val neighborDistances = mapNeighborhood(default = POSITIVE_INFINITY) {
+        if (it == localId) 0.0 else sensor.distanceTo(it)
+    }
     val role = electAnchors(
         neighborDistances,
         leaderElectionBound = parameters.leaderElectionBound,

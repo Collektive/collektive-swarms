@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.kotlin.multiplatform)
+    alias(libs.plugins.kotlin.serialization)
     alias(libs.plugins.collektive)
     alias(libs.plugins.dokka)
     alias(libs.plugins.gitSemVer)
@@ -25,6 +26,7 @@ kotlin {
         commonMain.dependencies {
             api(libs.collektive.dsl)
             implementation(libs.collektive.stdlib)
+            implementation(libs.kotlinx.serialization.core)
         }
         commonTest.dependencies {
             implementation(kotlin("test"))
