@@ -1,3 +1,19 @@
+## [0.1.2](https://github.com/Collektive/collektive-swarms/compare/0.1.1...0.1.2) (2026-12-03)
+
+### Dependency updates
+
+* **core-deps:** update kotlin to v2.5.0 ([e415c88](https://github.com/Collektive/collektive-swarms/commit/e415c88fcb9110a749a9e32176a2ca1d9e243d2c))
+* **deps:** update node.js to 26.14 ([e1325c4](https://github.com/Collektive/collektive-swarms/commit/e1325c476dddadf21924cbf817d395f68bade42d))
+* **deps:** update plugin publishoncentral to v9.3.4 ([91d4b25](https://github.com/Collektive/collektive-swarms/commit/91d4b250e019e2ab5bf02f2b85003f7e3de02364))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([bb68cbf](https://github.com/Collektive/collektive-swarms/commit/bb68cbfb95dee3b41b7dcce2499b6d6709fce191))
+
+### General maintenance
+
+* **release:** update gradle.properties .env versions to 0.1.1 [skip ci] ([0281dd6](https://github.com/Collektive/collektive-swarms/commit/0281dd6cc62642116c5de2fc21211650ba650259))
+
 ## [0.1.1](https://github.com/Collektive/collektive-swarms/compare/0.1.0...0.1.1) (2026-12-01)
 
 ### Dependency updates
