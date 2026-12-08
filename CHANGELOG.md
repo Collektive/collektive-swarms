@@ -1,3 +1,18 @@
+## [0.1.3](https://github.com/Collektive/collektive-swarms/compare/0.1.2...0.1.3) (2026-12-08)
+
+### Dependency updates
+
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([d24c3fd](https://github.com/Collektive/collektive-swarms/commit/d24c3fdbd9206da4c8248bc77dcaaff8f4fe83c9))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([dada741](https://github.com/Collektive/collektive-swarms/commit/dada741f58899b7a9e58a4e9d9f644f86fa07486))
+
+### Documentation
+
+* **deps:** update plugin dokka to v2.3.1 ([ceba829](https://github.com/Collektive/collektive-swarms/commit/ceba8298103e3120f6ea64739c8993f2b9dacdb9))
+
+### General maintenance
+
+* **release:** update gradle.properties .env versions to 0.1.2 [skip ci] ([7bc3c59](https://github.com/Collektive/collektive-swarms/commit/7bc3c5912fe8e8f57dd2839153a5eddcbdb59237))
+
 ## [0.1.2](https://github.com/Collektive/collektive-swarms/compare/0.1.1...0.1.2) (2026-12-03)
 
 ### Dependency updates
