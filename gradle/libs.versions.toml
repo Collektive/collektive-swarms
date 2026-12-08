@@ -10,7 +10,7 @@ collektive-test-tooling = { module = "it.unibo.collektive:collektive-test-toolin
 
 [plugins]
 collektive = { id = "it.unibo.collektive.collektive-plugin", version.ref = "collektive" }
-dokka = { id = "org.jetbrains.dokka", version = "2.3.0" }
+dokka = { id = "org.jetbrains.dokka", version = "2.3.1" }
 gitSemVer = { id = "org.danilopianini.git-sensitive-semantic-versioning", version = "7.3.0" }
 kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
 kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
