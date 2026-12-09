@@ -15,4 +15,4 @@ gitSemVer = { id = "org.danilopianini.git-sensitive-semantic-versioning", versio
 kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
 kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
 kotlin-qa = { id = "org.danilopianini.gradle-kotlin-qa", version = "1.10.2" }
-publishOnCentral = { id = "org.danilopianini.publish-on-central", version = "9.3.4" }
+publishOnCentral = { id = "org.danilopianini.publish-on-central", version = "9.3.5" }
