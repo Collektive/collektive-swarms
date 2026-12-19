@@ -17,7 +17,12 @@ repositories {
 kotlin {
     jvmToolchain(17)
     jvm()
-    js { nodejs() }
+    js {
+        nodejs {
+            // The aggregate tests simulate hundreds of rounds: way slower than mocha's default 2s on JS.
+            testTask { useMocha { timeout = "600000" } } // 10 minutes
+        }
+    }
     linuxX64()
     macosArm64()
     mingwX64()
@@ -30,6 +35,7 @@ kotlin {
         }
         commonTest.dependencies {
             implementation(kotlin("test"))
+            implementation(libs.collektive.test.tooling)
         }
     }
 }
