@@ -1,3 +1,32 @@
+## [0.1.4](https://github.com/Collektive/collektive-swarms/compare/0.1.3...0.1.4) (2026-12-25)
+
+### Dependency updates
+
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.162 ([3acb164](https://github.com/Collektive/collektive-swarms/commit/3acb164de45c5ab3398eb4ba8f63b7940842cf08))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.163 ([7569156](https://github.com/Collektive/collektive-swarms/commit/756915688a8e8444155956dbd2f0327e1dcfb467))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.166 ([fbdfe74](https://github.com/Collektive/collektive-swarms/commit/fbdfe74608932bf546163a54a045253310fffe12))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.167 ([263d046](https://github.com/Collektive/collektive-swarms/commit/263d04602780db738586a1a66ac42c281dfd0642))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.168 ([60b505a](https://github.com/Collektive/collektive-swarms/commit/60b505a10c93d065abc46a6bbb44821b58627169))
+* **deps:** update gradle to v9.9.4 ([1e2886f](https://github.com/Collektive/collektive-swarms/commit/1e2886f67f7553ede14226106f40c0b31e3eca58))
+* **deps:** update node.js to 26.15 ([174e949](https://github.com/Collektive/collektive-swarms/commit/174e94954de3217c494f76f06580877dc3a9a0b5))
+* **deps:** update plugin publishoncentral to v9.3.5 ([d3dca2a](https://github.com/Collektive/collektive-swarms/commit/d3dca2af5f76e502fede36c908ef5940cb19bf47))
+* **deps:** update plugin publishoncentral to v9.3.6 ([3922902](https://github.com/Collektive/collektive-swarms/commit/3922902426cc2ac1a61aaefca2a4f920c5ed40dc))
+* **deps:** update plugin publishoncentral to v9.4.0 ([2b431be](https://github.com/Collektive/collektive-swarms/commit/2b431bedc3069d7c2bcb63544e6319bd696d9e49))
+
+### Bug Fixes
+
+* **ci:** fail the success job when a job is cancelled ([57d48b9](https://github.com/Collektive/collektive-swarms/commit/57d48b999cdf08effc3e8ab537c8163255d24699))
+
+### Build and continuous integration
+
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.53 ([f325fce](https://github.com/Collektive/collektive-swarms/commit/f325fce953bc6e63e2c76b23f822dedfbb2fffda))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.54 ([93df4df](https://github.com/Collektive/collektive-swarms/commit/93df4dfa93f392f94d281081fb2d000e4c4793c4))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.1.0 ([f99ce1e](https://github.com/Collektive/collektive-swarms/commit/f99ce1e182d97079fa65cb2a44d2254cf8d30d33))
+
+### General maintenance
+
+* **release:** update gradle.properties .env versions to 0.1.3 [skip ci] ([afbaab2](https://github.com/Collektive/collektive-swarms/commit/afbaab29a6088882627b6f67a35d9ec8da0c70d5))
+
 ## [0.1.3](https://github.com/Collektive/collektive-swarms/compare/0.1.2...0.1.3) (2026-12-08)
 
 ### Dependency updates
