@@ -27,7 +27,7 @@ jobs:
         with:
           fetch-depth: 0
           fetch-tags: true
-      - uses: DanySK/build-check-deploy-gradle-action@4.0.54
+      - uses: DanySK/build-check-deploy-gradle-action@4.1.0
         with:
           should-deploy: false # Publishing disabled for now: restore the lines below to enable it
           # # Deploy from macOS since it supports all the platforms
@@ -58,7 +58,7 @@ jobs:
         uses: actions/setup-node@v7.2.0
         with:
           node-version-file: package.json
-      - uses: DanySK/build-check-deploy-gradle-action@4.0.54
+      - uses: DanySK/build-check-deploy-gradle-action@4.1.0
         with:
           retries-on-failure: '1'
           build-command: true
